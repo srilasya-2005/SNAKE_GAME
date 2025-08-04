@@ -1,0 +1,38 @@
+# Snake Game 🐍
+
+A simple Snake game built with Python and Pygame.
+
+## How to Run
+
+1. **Install Python** (version 3.x recommended).
+2. **Install Pygame**:
+   ```sh
+   pip install pygame
+   ```
+3. **Run the game**:
+   ```sh
+   python snake.py
+   ```
+
+## Controls
+
+- **Arrow keys**: Move the snake (Up, Down, Left, Right)
+
+## Gameplay
+
+- Eat the red food to grow and score points.
+- Avoid running into the walls or yourself.
+- The game ends when the snake collides with the wall or itself.
+
+## File Structure
+
+- [`snake.py`](snake.py): Main game file.
+
+## Requirements
+
+- Python 3.x
+- Pygame
+
+## License
+
+MIT License
